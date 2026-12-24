@@ -1,6 +1,7 @@
 # FutureTide
 
-Interactive Southern Ocean expedition for the Georgia Tech BDBI Grokathon. Sail CCAMLR waters, dive with Antarctic krill, and compare three fossil-fuel pathways in 2035, 2050, and 2100.
+Interactive Southern Ocean expedition for the Georgia Tech BDBI Grokathon. 
+Sail CCAMLR waters, dive with Antarctic krill, and compare three fossil-fuel pathways in 2035, 2050, and 2100.
 
 Numbers and briefings are **illustrative scenarios** inspired by [FishCast](https://github.com/gt-big-data/fish-cast). They are not validated model forecasts.
 
